@@ -7,7 +7,7 @@ http://107.150.60.122/live/cctv2hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-3 综艺" group-title="常用",CCTV-3 综艺
 http://192.151.150.154/live/cctv3hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-4 中文国际" group-title="常用",CCTV-4 中文国际
-http://192.151.150.154/live/cctv4hd.m3u8
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv4hd
 #EXTINF:-1 tvg-name="CCTV-5 体育" group-title="常用",CCTV-5 体育
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=cctv5hd
 #EXTINF:-1 tvg-name="CCTV-5+ 体育赛事" group-title="常用",CCTV-5+ 体育赛事
@@ -44,7 +44,7 @@ https://idclive.hljtv.com:4430/live/dushi_hd.m3u8
 https://idclive.hljtv.com:4430/live/hljxw_hd.m3u8
 
 #EXTINF:-1 tvg-name="CCTV-7 国防军事" group-title="央视频道",CCTV-7 国防军事
-http://192.151.150.154/live/cctv7hd.m3u8
+http://107.150.60.122/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-9 纪录" group-title="央视频道",CCTV-9 纪录
 http://192.151.150.154/live/cctv9hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-11 戏曲" group-title="央视频道",CCTV-11 戏曲
@@ -65,7 +65,7 @@ http://107.150.60.122/live/szwshd.m3u8
 #EXTINF:-1 tvg-name="天津卫视" group-title="卫视频道",天津卫视
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=tjwshd
 #EXTINF:-1 tvg-name="辽宁卫视" group-title="卫视频道",辽宁卫视
-http://192.151.150.154/live/lnwshd.m3u8
+http://38.75.136.137:98/gslb/dsdqpub/lnwshd.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道",江西卫视
 http://107.150.60.122/live/jxwshd.m3u8
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道",四川卫视
@@ -81,7 +81,7 @@ http://107.150.60.122/live/jlwshd.m3u8
 #EXTINF:-1 tvg-name="重庆卫视" group-title="卫视频道",重庆卫视
 http://192.151.150.154/live/cqwshd.m3u8
 #EXTINF:-1 tvg-name="云南卫视" group-title="卫视频道",云南卫视
-http://107.150.60.122/live/ynwshd.m3u8
+http://192.151.150.154/live/ynwshd.m3u8
 #EXTINF:-1 tvg-name="贵州卫视" group-title="卫视频道",贵州卫视
 https://qnhi-hls.gzstv.com/livegztv-hi/CH01_hd.m3u8
 #EXTINF:-1 tvg-name="东南卫视" group-title="卫视频道",东南卫视
@@ -150,6 +150,8 @@ http://101.35.240.114:88/live.php?id=CCTV3
 #EXTINF:-1 tvg-name="CCTV-4 中文国际·备" http-user-agent="AptvPlayer-UA" group-title="备用线路",CCTV-4 中文国际·备
 #EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV4
+#EXTINF:-1 tvg-name="CCTV-4 中文国际·备2" group-title="备用线路",CCTV-4 中文国际·备2
+http://107.150.60.122/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-5 体育·备" http-user-agent="AptvPlayer-UA" group-title="备用线路",CCTV-5 体育·备
 #EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV5
@@ -161,6 +163,8 @@ http://101.35.240.114:88/live.php?id=CCTV6
 #EXTINF:-1 tvg-name="CCTV-7 国防军事·备" http-user-agent="AptvPlayer-UA" group-title="备用线路",CCTV-7 国防军事·备
 #EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV7
+#EXTINF:-1 tvg-name="CCTV-7 国防军事·备2" group-title="备用线路",CCTV-7 国防军事·备2
+http://192.151.150.154/live/cctv7hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-8 电视剧·备" http-user-agent="AptvPlayer-UA" group-title="备用线路",CCTV-8 电视剧·备
 #EXTVLCOPT:http-user-agent=AptvPlayer-UA
 http://101.35.240.114:88/live.php?id=CCTV8
@@ -202,3 +206,7 @@ http://192.151.150.154/live/dfwshd.m3u8
 http://107.150.60.122/live/bjwshd.m3u8
 #EXTINF:-1 tvg-name="黑龙江卫视·备" group-title="备用线路",黑龙江卫视·备
 http://63.141.230.178:82/gslb/zbdq5.m3u8?id=hljwshd
+#EXTINF:-1 tvg-name="辽宁卫视·备" group-title="备用线路",辽宁卫视·备
+http://192.151.150.154/live/lnwshd.m3u8
+#EXTINF:-1 tvg-name="云南卫视·备" group-title="备用线路",云南卫视·备
+http://63.141.230.178:82/gslb/zbdq5.m3u8?id=ynwshd
